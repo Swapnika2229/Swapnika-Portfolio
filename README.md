@@ -1,74 +1,93 @@
-# 🍑 Peach Portfolio
+# 🍑 Swapnika Mohanty — AI & Software Developer
 
-A warm, friendly, animated developer portfolio, built with React, GSAP and lots of little details.
-Free to use: fork it, edit **one file**, swap in your photos, and ship it.
+A warm, interactive developer portfolio showcasing my journey in Computer Science Engineering, AI/ML, Generative AI, and software development. Built with React, GSAP, and thoughtful visual details.
 
-Made by **[Lohitha Damisetti](https://github.com/lohithadamisetti123)**.
+🔗 **Portfolio:** Add your deployed portfolio URL here  
+💻 **GitHub:** [Swapnika2229](https://github.com/Swapnika2229)  
+💼 **LinkedIn:** [Swapnika Mohanty](https://www.linkedin.com/in/swapnika-mohanty-15a337344)
 
-## ✨ Highlights
+## ✨ About
 
-- **Hero:** a cut-out portrait that **turns to look at your cursor**.
-- **About:** a photo stack you can click through, with one role per photo.
-- **Work:** project cards that start scattered and tidy themselves up as you scroll.
-- **Journey:** a scrapbook map with taped polaroids and a road that draws itself while your avatar travels along it.
-- **Toolbox:** a sticker sheet of skills you can drag around, plus a Shuffle button.
-- **Milestones:** a certificate wall with issuer logos, and big numbers that roll into place.
-- **Contact:** a coral card with a cut-out "say hi" sticker.
-- Soft curved section edges, smooth scrolling (Lenis), and a responsive layout for phones.
+I am a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, and software development. I enjoy building intelligent and practical applications using Python, modern web technologies, and Generative AI.
 
-## 🛠 Tech stack
+- **CGPA:** 9.7/10
+- **Graduation:** 2027
+- **Focus Areas:** AI/ML, Generative AI, Python, Software Development
 
-React 19 · Vite · GSAP (ScrollTrigger, SplitText, Draggable) · Lenis · Bricolage Grotesque, DM Sans and Caveat fonts
+## 🚀 Featured Projects
 
-## 🚀 Getting started
+- **LearnEase AI** — An AI-powered learning assistant that simplifies educational documents.
+- **AI Multi-Agent Travel Planner** — An intelligent travel planning application with itinerary generation and interactive features.
+- **AI Legal Document Assistant** — An AI-based application for assisting with legal document analysis.
+- **ResumeIQ AI** — An AI-powered resume analysis and career assistance project.
+- **ResiliScope** — A solo project for experimenting with application resilience, fault simulation, and analytics.
+
+Explore my repositories for project details, implementations, and documentation.
+
+## 🛠 Tech Stack
+
+**Frontend:** React, JavaScript, HTML, CSS  
+**Animation:** GSAP, ScrollTrigger, Draggable  
+**Build Tool:** Vite  
+**Other:** Lenis, responsive design, interactive UI development
+
+## 🎨 Portfolio Features
+
+- Interactive hero section with an illustrated portrait
+- Animated project showcase
+- Journey and milestones sections
+- Interactive skills toolbox
+- Certifications and achievements
+- Responsive layout for desktop and mobile
+- Smooth scrolling and scroll-based animations
+- Personalized visual design and micro-interactions
+
+## 💻 Run Locally
 
 ```bash
-git clone https://github.com/lohithadamisetti123/Peach-Portfolio.git
-cd Peach-Portfolio
+git clone https://github.com/Swapnika2229/Swapnika-Portfolio.git
+cd Swapnika-Portfolio
 npm install
-npm run dev        # http://localhost:5173
+npm run dev
 ```
 
 Build for production:
 
 ```bash
-npm run build      # outputs to dist/
-npm run preview    # preview the build locally
+npm run build
+npm run preview
 ```
 
-## 🎨 Make it yours
+## 📁 Project Structure
 
-| What to change | Where |
-|---|---|
-| Name, intro, links, projects, journey, skills, certificates, numbers | `src/data.js` |
-| Colours and fonts | the `:root` variables at the top of `src/styles/global.css` |
-| Round avatar (square photo) | `public/img/faces/` |
-| Photo-stack and polaroid photos (4:5 portraits) | `public/img/photos/` |
-| Cut-out frames for the cursor-tracking hero | `public/img/stickers/lg` (full size) and `sm` (half size) |
-| Page title and description | `index.html` |
+```text
+Swapnika-Portfolio/
+├── public/
+│   └── img/
+├── src/
+│   ├── components/
+│   ├── lib/
+│   ├── styles/
+│   ├── App.jsx
+│   ├── data.js
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
 
-**Palette:** `#FFF9F5` background · `#30221F` text · `#FF8066` coral · `#FFE5D9` peach
+## 🌐 Deployment
 
-### Making your own cursor-tracking cut-out
+This portfolio can be deployed using Vercel, Netlify, or another static hosting platform.
 
-1. Record about 1–2 seconds of yourself on a plain background, slowly turning your head to one side.
-2. Export the frames: `ffmpeg -i clip.mp4 f%03d.png`
-3. Remove the background (for example with [rembg](https://github.com/danielgatis/rembg)) and add a white outline if you want the sticker look.
-4. Save the frames as transparent WebP, named `f000.webp`, `f001.webp`… in `public/img/stickers/lg`, with half-size copies in `sm`.
-5. Set `lookFrames` in `src/data.js` to the first and last frame numbers.
+For Vite projects:
+- **Build command:** `npm run build`
+- **Output directory:** `dist`
 
-No video? A single cut-out photo works too. Set `from` and `to` to the same frame.
+## 📄 Credits & License
 
-> 🔒 Keep personal details such as your phone number out of `data.js`. This site is public.
+This portfolio is based on the Peach Portfolio template originally created by [Lohitha Damisetti](https://github.com/lohithadamisetti123).
 
-## 🌐 Deploy
+The project code is licensed under the MIT License. Please refer to the repository's `LICENSE` file for details.
 
-Works on any static host:
-
-- **Vercel / Netlify:** import the repo. Framework: Vite · Build command: `npm run build` · Output folder: `dist`
-- **GitHub Pages:** run `npm run build` and publish the `dist` folder. Paths are relative, so it works under `/repo-name/` too.
-
-## 📄 License
-
-MIT for the code. The photos in `public/img` belong to the author, so **please replace them with your own**.
-Brand logos come from [Simple Icons](https://simpleicons.org) (CC0).
+Portfolio content, personal information, and customizations reflect my own profile and work.
