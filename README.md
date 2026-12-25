@@ -84,10 +84,6 @@ For Vite projects:
 - **Build command:** `npm run build`
 - **Output directory:** `dist`
 
-## 📄 Credits & License
+## 📄 License
 
-This portfolio is based on the Peach Portfolio template originally created by [Lohitha Damisetti](https://github.com/lohithadamisetti123).
-
-The project code is licensed under the MIT License. Please refer to the repository's `LICENSE` file for details.
-
-Portfolio content, personal information, and customizations reflect my own profile and work.
+This portfolio is customized and developed for Swapnika Mohanty. The project includes code based on an existing MIT-licensed template. Refer to the `LICENSE` file for the applicable copyright and license terms.
